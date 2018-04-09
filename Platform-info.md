@@ -19,7 +19,7 @@
 * 2 x Gigabit Ethernet
 
 ## PR2100, PR4100: 
-* Intel® Pentium™ N3710 1.6 Quad-Core* 
+* Intel® Pentium™ N3710 1.6 Quad-Core 
 * 4 GB SO-DIMM DDR3L Low-Voltage 1.35 Volt 1600 MHz (2 GB x 2 slots, extendable to 2 x 8 GB non-ECC)
 * 3 x USB 3.0 (1 front, 2 rear)
 * 2 x Gigabit Ethernet
