@@ -1,30 +1,49 @@
 Welcome to the WD community wiki.
 
-(Soon) you'll find a lot of info here about WD NAS devices.
-This only applies to the OS3 product line, not the new My Cloud Home series.
+In the near future, you'll find a lot of info here about WD MyCloud NAS devices.
+Only OS3 based products are handled here. Most of the information used to be available on developer.mycloud.com.
 
-Devices
-* EX2100, EX4100
-* DL2100, DL4100
-* PR2100, PR4100
+## Supported Devices
 
-Topics
-* Platform info
-  * https://docs.google.com/spreadsheets/d/1kdgN_Dn58hR8psrTnMHZNmpzxY6BfKERAzWCF6J5XcA/edit#gid=0
-* Apps
-  * Crontab
-    * https://community.wd.com/t/guide-how-to-make-persistent-system-changes-crontab-etc/201268
-  * Entware
-    * https://community.wd.com/t/package-entware-the-ultimate-repo-with-about-2000-packages/213711
-  * Docker
-    * https://community.wd.com/t/package-docker-v17-12-1-ce-for-pr2100-pr4100/222305
-  * How to create apps for WD NAS
-* Custom firmware
-  * Firmware mods
-    * ARM models: https://community.wd.com/t/clean-os-debian-openmediavault-and-other-firmwares/93714
-  * Debian
-  * Custom kernel
-    * https://github.com/michaelroland/wdnas-dl2100-kernel
-  * Hardware tools
-    * https://github.com/michaelroland/wdnas-dl2100-hwtools
-* Contribute
+* WD MyCloud (Gen1)
+* WD MyCloud (Gen2)
+* WD MyCloud EX1100
+* WD MyCloud Mirror (Gen1)
+* WD MyCloud Mirror (Gen2)
+* WD MyCloud EX2
+* WD MyCloud EX2 Ultra
+* WD MyCloud EX4
+* WD MyCloud EX2100
+* WD MyCloud EX4100
+* WD MyCloud DL2100
+* WD MyCloud DL2200
+* WD MyCloud DL4100
+* WD MyCloud PR2100
+* WD MyCloud PR4100
+
+For the new MyCloud Home series, go to INSERTLINK. 
+* WD MyCloud Home
+* WD MyCloud Home Duo
+
+## Platform info
+* https://docs.google.com/spreadsheets/d/1kdgN_Dn58hR8psrTnMHZNmpzxY6BfKERAzWCF6J5XcA/edit#gid=0
+
+## Apps
+* Crontab
+  * https://community.wd.com/t/guide-how-to-make-persistent-system-changes-crontab-etc/201268
+* Entware
+  * https://community.wd.com/t/package-entware-the-ultimate-repo-with-about-2000-packages/213711
+* Docker
+  * https://community.wd.com/t/package-docker-v17-12-1-ce-for-pr2100-pr4100/222305
+* How to create apps for WD NAS
+
+## Custom firmware
+* Firmware mods
+  * ARM models: https://community.wd.com/t/clean-os-debian-openmediavault-and-other-firmwares/93714
+* Debian
+* Custom kernel
+  * https://github.com/michaelroland/wdnas-dl2100-kernel
+* Hardware tools
+  * https://github.com/michaelroland/wdnas-dl2100-hwtools
+
+## Contribute
