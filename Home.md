@@ -27,6 +27,9 @@ For the new MyCloud Home series, go to INSERTLINK.
 * WD MyCloud Home
 * WD MyCloud Home Duo
 
+## Motherload of info by Allester Fox
+* https://drive.google.com/drive/folders/0B_6OlQ_H0PxVRXF4aFpYS2dzMEE
+
 ## Platform info
 * https://docs.google.com/spreadsheets/d/1kdgN_Dn58hR8psrTnMHZNmpzxY6BfKERAzWCF6J5XcA/edit#gid=0
 
