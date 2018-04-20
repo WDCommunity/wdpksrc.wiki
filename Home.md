@@ -41,6 +41,8 @@ For the new MyCloud Home series, go to INSERTLINK.
 * Docker
   * https://community.wd.com/t/package-docker-v17-12-1-ce-for-pr2100-pr4100/222305
 * How to create apps for WD NAS
+* Firmware 4.x apps
+  * http://teanazar.com/wdmycloud/
 
 ## Custom firmware
 * Firmware mods
