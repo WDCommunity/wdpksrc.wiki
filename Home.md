@@ -49,6 +49,7 @@ For the new MyCloud Home series, go to INSERTLINK.
   * ARM models: https://community.wd.com/t/clean-os-debian-openmediavault-and-other-firmwares/93714
 * Debian
 * Custom kernel
+  * https://github.com/Johns-Q/wdmc-gen2
   * https://github.com/michaelroland/wdnas-dl2100-kernel
 * Hardware tools
   * https://github.com/michaelroland/wdnas-dl2100-hwtools
