@@ -51,8 +51,11 @@ For the new MyCloud Home series, go to INSERTLINK.
 * Custom kernel
   * https://github.com/Johns-Q/wdmc-gen2
   * https://github.com/michaelroland/wdnas-dl2100-kernel
-* Hardware tools
-  * https://github.com/michaelroland/wdnas-dl2100-hwtools
+* Hardware control (fan, temperature, lcd, ...)
+  * DL2100, DL4100, PR2100, PR4100: https://github.com/michaelroland/wdnas-dl2100-hwtools
+  * ARM models (Ex, mirror, ...): 
+    * https://github.com/c-MM/mcm-daemon
+    * https://github.com/halmartin/mcm-daemon
 
 ## Contribute
 
