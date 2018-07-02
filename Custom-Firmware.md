@@ -1,5 +1,6 @@
 ## Debian
 
+* https://forum.doozan.com/read.php?2,32146,32146#msg-32146
 * https://fox-exe.ru/WDMyCloud/WDMyCloud-Gen2/Debian/
 * https://community.wd.com/t/guide-how-to-install-debian-linux-on-the-my-cloud-pr4100-nas/217141
 
