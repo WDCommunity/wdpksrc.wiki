@@ -23,7 +23,7 @@ The goal is to create an open source environment to build apps for the whole OS3
 * WD MyCloud PR2100
 * WD MyCloud PR4100
 
-For the new MyCloud Home series, go to INSERTLINK. 
+For the new MyCloud Home series, go to MISSINGLINK. 
 * WD MyCloud Home
 * WD MyCloud Home Duo
 
@@ -40,23 +40,28 @@ For the new MyCloud Home series, go to INSERTLINK.
   * https://community.wd.com/t/package-entware-the-ultimate-repo-with-about-2000-packages/213711
 * Docker
   * https://community.wd.com/t/package-docker-v17-12-1-ce-for-pr2100-pr4100/222305
-* How to create apps for WD NAS
+  * Docker for EX models coming soon.
 * Firmware 4.x apps
   * http://teanazar.com/wdmycloud/
+* mksapkg python version
+* How to create apps
 
 ## Custom firmware
-* Firmware mods
-  * ARM models: https://community.wd.com/t/clean-os-debian-openmediavault-and-other-firmwares/93714
-* Debian
-* Custom kernel
-  * https://github.com/Johns-Q/wdmc-gen2
-  * https://github.com/michaelroland/wdnas-dl2100-kernel
-* Hardware control (fan, temperature, lcd, ...)
-  * DL2100, DL4100, PR2100, PR4100: https://github.com/michaelroland/wdnas-dl2100-hwtools
-  * ARM models (Ex, mirror, ...): 
+* ARM models:
+  * https://community.wd.com/t/clean-os-debian-openmediavault-and-other-firmwares/93714
+  * https://forum.doozan.com/read.php?2,32146,32146#msg-32146
+  * https://watchmysys.com/blog/2018/02/debian-on-wd-ex2100-installation-instructions/
+  * Custom kernel
+    * https://github.com/Johns-Q/wdmc-gen2
+  * Hardware control
     * https://github.com/c-MM/mcm-daemon
     * https://github.com/halmartin/mcm-daemon
-
+* x64 models (DL2100, DL4100, PR2100, PR4100)
+  * Custom kernel
+    * https://github.com/michaelroland/wdnas-dl2100-kernel
+  * Hardware control (fan, temperature, lcd, ...)
+    * https://github.com/michaelroland/wdnas-dl2100-hwtools
+  
 ## Contribute
 
-TODO. All help is welcome.
+All help is welcome.
