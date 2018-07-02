@@ -41,6 +41,8 @@ For the new MyCloud Home series, go to MISSINGLINK.
 * Docker
   * https://community.wd.com/t/package-docker-v17-12-1-ce-for-pr2100-pr4100/222305
   * Docker for EX models coming soon.
+* Emby
+  * https://emby.media/community/index.php?/topic/59597-emby-server-for-western-digital-nas/
 * Firmware 4.x apps
   * http://teanazar.com/wdmycloud/
 * mksapkg python version
