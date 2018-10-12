@@ -6,20 +6,24 @@ Only OS3 based products are handled here. Most of the information used to be ava
 The goal is to create an open source environment to build apps for the whole OS3 range in similar fashion as they do on SynoCommunity.
 
 ## Supported Devices
-
-* WD MyCloud (Gen1)
-* WD MyCloud (Gen2)
-* WD MyCloud EX1100
-* WD MyCloud Mirror (Gen1)
-* WD MyCloud Mirror (Gen2)
+### ARM OS3 v2.11.xxx with kernel 3.2.40
+* WD MyCloud (Gen1) 
 * WD MyCloud EX2
-* WD MyCloud EX2 Ultra
 * WD MyCloud EX4
+* WD MyCloud Mirror (Gen1)
+
+### ARM OS3 v2.30.xxx with kernel 3.10.39
+* WD MyCloud (Gen2) (OS kernel)
+* WD MyCloud Mirror (Gen2)
 * WD MyCloud EX2100
 * WD MyCloud EX4100
+* WD MyCloud EX2 Ultra
+
+### x64 OS3 v2.30.xxx with kernel 3.10.38
 * WD MyCloud DL2100
-* WD MyCloud DL2200
 * WD MyCloud DL4100
+
+### x64 OS3 v2.30.xxx with kernel 4.1.13
 * WD MyCloud PR2100
 * WD MyCloud PR4100
 
