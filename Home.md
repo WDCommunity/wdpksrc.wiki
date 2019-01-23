@@ -64,18 +64,18 @@ For the new MyCloud Home series, go to MISSINGLINK.
     * https://github.com/halmartin/mcm-daemon
 * x64 models (DL2100, DL4100, PR2100, PR4100)
   * FreeNAS
-    * Easy to setup and nice web GUI. Requires 8GB+ ram though.
-    * https://community.wd.com/t/firmware-freenas-on-pr2100-pr4100-updated/218730
+    Easy to setup and nice web GUI. Requires 8GB+ ram though.
+    https://community.wd.com/t/firmware-freenas-on-pr2100-pr4100-updated/218730
   * Ubuntu
-    * Recommended as it's easy to setup and maintain, but no web GUI out of the box.
-    * https://community.wd.com/t/guide-how-to-install-ubuntu-18-04-server-on-the-my-cloud-pr4100-nas/232786
+    Recommended as it's easy to setup and maintain, but no web GUI out of the box.
+    https://community.wd.com/t/guide-how-to-install-ubuntu-18-04-server-on-the-my-cloud-pr4100-nas/232786
   * Debian
-    * Great guide, but requires a bit of fiddling with the kernel.. supports OpenMediaVault though.
-    * https://community.wd.com/t/guide-how-to-install-debian-linux-on-the-my-cloud-pr4100-nas/217141
+    Great guide, but requires a bit of fiddling with the kernel.. supports OpenMediaVault though.
+    https://community.wd.com/t/guide-how-to-install-debian-linux-on-the-my-cloud-pr4100-nas/217141
   * Custom kernel
-    * https://github.com/michaelroland/wdnas-dl2100-kernel
+    https://github.com/michaelroland/wdnas-dl2100-kernel
   * Hardware control (fan, temperature, lcd, ...)
-    * https://github.com/michaelroland/wdnas-dl2100-hwtools
+    https://github.com/michaelroland/wdnas-dl2100-hwtools
   
 ## Contribute
 
