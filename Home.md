@@ -9,8 +9,8 @@ Official developer documentation: https://developer.westerndigital.com/develop/h
 ## Supported Devices
 ### ARM OS3 v2.12.xxx with kernel 3.2.40
 * WD MyCloud (Gen1) 
-* WD MyCloud EX2
-* WD MyCloud EX4
+* WD MyCloud EX2 -- EGLIBC 2.15
+* WD MyCloud EX4 -- ancient toolchain with EGLIBC 2.8
 * WD MyCloud Mirror (Gen1)
 
 ### ARM OS3 v2.30.xxx with kernel 3.10.39
