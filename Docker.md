@@ -21,7 +21,8 @@ Here's a list with containers that don't work for ARM (and replacements where po
 - mariadb/armv7
 
 ## Portainer
-The Docker package here ships with "Portainer", a web service to manage your Docker server.
+The Docker package here ships with "Portainer", a web service to manage your docker environment.
+For more info, check the [official website](https://www.portainer.io/).
 
 To update Portainer, see [here](https://github.com/WDCommunity/wdpksrc/issues/41).
 
