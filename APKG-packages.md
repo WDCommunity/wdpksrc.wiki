@@ -22,4 +22,4 @@ TODO
 
 ## Creating an APKG package
 
-See the (example)[https://github.com/WDCommunity/wdpksrc/tree/master/wdpk/sample]
+See the [example](https://github.com/WDCommunity/wdpksrc/tree/master/wdpk/sample)
