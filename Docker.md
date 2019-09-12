@@ -15,7 +15,7 @@ For ARM based installations we made a custom build that doesn't depend on the `s
 
 ## Uninstall
 When you want to completely erase the changes made by this package, uninstall docker via the apps tab in the web UI.
-Then use SSH (e.g. with winscp) to remove the [docker root](#Docker root).
+Then use SSH (e.g. with winscp) to remove the [docker root](#Docker-root).
 
 ## Portainer
 The Docker package here ships with "Portainer", a web service to manage your Docker server.
