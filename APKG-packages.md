@@ -19,3 +19,7 @@ The mksapkg tool signs the package, adds it to an archive and adds a platform sp
 ### Header fields
 
 TODO
+
+## Creating an APKG package
+
+See the (example)[https://github.com/WDCommunity/wdpksrc/tree/master/wdpk/sample]
