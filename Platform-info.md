@@ -49,5 +49,5 @@
 * 8GB	Hynix SO-DIMM	HMT41GS6AFR8A-PB
 
 ### works just as well
-* 8GB QUMOX
+* 2x8GB QUMOX SO-DIMM 1600Mhz PC3L-12800S CL11 Module (62 euro on amazon)
 
