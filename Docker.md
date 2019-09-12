@@ -12,11 +12,19 @@ The docker root is located at `/shares/Volume_1/Nas_Prog/_docker`, symlinked at 
 
 ### ARM based platforms
 For ARM based installations we made a custom build that doesn't depend on the `seccomp` kernel module.
+Some containers are incompatible with the 64k kernel page size used on the My Cloud OS.
+
+Here's a list with containers that don't work for ARM (and replacements where possible)
+
+- redis/armv7
+- mysql/armv7
+- mariadb/armv7
 
 ## Portainer
 The Docker package here ships with "Portainer", a web service to manage your Docker server.
 
 To update Portainer, see [here](https://github.com/WDCommunity/wdpksrc/issues/41).
+
 
 ## Uninstall
 When you want to completely erase the changes made by this package, uninstall docker via the apps tab in the web UI.
