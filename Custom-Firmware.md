@@ -39,7 +39,7 @@
   * Custom kernel
     https://github.com/michaelroland/wdnas-dl2100-kernel
   * Hardware control (fan, temperature, lcd, ...)
-    https://github.com/michaelroland/wdnas-dl2100-hwtools
+    https://github.com/wdcommunity/wdnas-hwtools
 
 # Core tools for OS3 firmware modding
 - https://github.com/michaelroland/wdnas-firmware-modding
