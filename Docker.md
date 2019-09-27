@@ -21,8 +21,15 @@ Here's a list with containers that don't work for ARM (and replacements where po
 - mariadb/armv7
 
 ## Portainer
-The Docker package here ships with "Portainer", a web service to manage your docker environment.
-For more info, check the [official website](https://www.portainer.io/).
+The Docker package here ships with [Portainer](https://www.portainer.io/), a web service to manage your docker environment.
+It runs on port 9000, which is also used by Twonky MediaServer... so make sure you disable DLNA before installing Docker.
+
+If it fails to run, please make a github ticket and provide output of the following commands:
+
+    ls /shares/Volume_1/Nas_Prog/
+    ls -l /var/lib/docker
+    docker ps
+    netstat -tulpn | grep 9000
 
 To update Portainer, see [here](https://github.com/WDCommunity/wdpksrc/issues/41).
 
