@@ -1,0 +1,1 @@
+Custom kernel and debian for My Book Live: https://github.com/ewaldc/My-Book-Live
