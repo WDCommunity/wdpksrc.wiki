@@ -1,8 +1,12 @@
 # Description
 
-My Cloud Home runs Android M on a Realtek RTD1295PBCG processor, which is completely different to the Linux based OS3.
+My Cloud Home is the latest product line with more focus towards basic home user features such as personal cloud and sharing, a bit less on traditional NAS services such as SSH, FTP, iSCSI, etc..
 
-[Source](https://community.wd.com/t/install-entware-on-wd-my-cloud-home-ssh-access-nfs-server-opkg-install-packages/228591/60)
+My Cloud Home runs the 'Kamino' stack on a Realtek RTD1295PBCG processor. Kamino is based on Android M, so it is completely different to the Linux based OS3. It's more difficult to modify the firmware and add custom scripts and applications, e.g. there's no simple button to enable SSH.
+
+[Hardware details](https://community.wd.com/t/install-entware-on-wd-my-cloud-home-ssh-access-nfs-server-opkg-install-packages/228591/60)
+
+The Realtek kernel source is not publicly available, so it's not easy to install custom firmware.
 
 # 3rd party apps
 
