@@ -5,7 +5,8 @@ Work in progress
 * [Hardware](#hardware-overview)
 * Firmware
 * [Apps](#3rd-party-apps)
-  * whatever
+  * [Downloads](#Downloads)
+  * [Create your own](#create-your-own)
 
 # Hardware overview
 
@@ -16,6 +17,10 @@ Back to [overview](#Overview)
 Back to [overview](#Overview)
 
 # 3rd party apps
+
+_Warning: use these applications at your own risk. Some of these apps may not be compatible with future firmware releases._
+
+When facing issues and you can't find answers on the community forum nor here, please [create a ticket](https://github.com/WDCommunity/wdpksrc/issues).
 
 ## Downloads
 
