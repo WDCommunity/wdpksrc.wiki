@@ -45,6 +45,8 @@ The My Passport Wireless also has completely different firmware.
 * https://docs.google.com/spreadsheets/d/1kdgN_Dn58hR8psrTnMHZNmpzxY6BfKERAzWCF6J5XcA/edit#gid=0
 
 ## Apps
+* My Cloud Gen2
+  * https://github.com/machsix/WDMyCloud-Gen2
 * Crontab
   * https://community.wd.com/t/guide-how-to-make-persistent-system-changes-crontab-etc/201268
 * Entware
