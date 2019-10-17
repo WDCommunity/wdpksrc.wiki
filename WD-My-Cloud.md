@@ -10,6 +10,8 @@ Work in progress
 
 # Hardware overview
 
+See [here](Platform-info)
+
 Back to [overview](#Overview)
 
 # OS3
