@@ -27,3 +27,22 @@ I prefer running a more up-to-date version of nginx instead of apache.
 I'm using apache for the WD firmware only on port 80 (not portforwarded in the router) and nginx for my own projects on https port 443 (portforwarded in my router).
 
 TODO: add script
+
+## Manage timezones
+
+Get the current date
+
+    date
+
+Get the current date in universal time (UTC)
+
+    date -u
+
+List available timezones
+
+    ls /usr/sbin/zoneinfo/
+
+Change the timezone
+
+    unlink /etc/localtime
+    ln -s /usr/sbin/zoneinfo/Amsterdam /etc/localtime
