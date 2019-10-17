@@ -1,3 +1,13 @@
+## Secure downloads with wget
+
+The firmware ships without ca certificates (or outdated certs) and uses wget --no-check-certificate too often.
+Use secure downloads by installing the mozilla ca bundle.
+
+```bash
+curl --remote-name --time-cond cacert.pem https://curl.haxx.se/ca/cacert.pem
+mv cacert.pem /etc/ssl/cert.pem
+```
+
 ## Public access to WD web
 
 Normally, the WD web interface is only available in the local network. Run this script to remove that limitation.
