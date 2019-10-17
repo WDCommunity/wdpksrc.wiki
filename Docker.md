@@ -8,9 +8,14 @@ TODO.
 OS3 ships with an old version of Docker. The package on wdcommunity.com disables the old docker and links to the new binaries instead.
 
 ### Docker root
-The docker root is located at `/shares/Volume_1/Nas_Prog/_docker`, symlinked at `/var/lib/docker`. This is persistent storage, so you won't lose data here on a reboot. The docker root contains data from docker containers, volumes, etc ...
+
+The docker root contains data from docker containers, volumes, etc ...
+On OS3, the docker root is located at `/var/lib/docker` which is a symlink to `/shares/Volume_1/Nas_Prog/_docker`. This is persistent storage, so you won't lose data here on a reboot. 
+
+You may want to delete (and recreate) this directory to get a clean slate.
 
 ### ARM based platforms
+
 For ARM based installations we made a custom build that doesn't depend on the `seccomp` kernel module.
 Some containers are incompatible with the 64k kernel page size used on the My Cloud OS.
 
@@ -21,6 +26,7 @@ Here's a list with containers that don't work for ARM (and replacements where po
 - mariadb/armv7
 
 ## Portainer
+
 The Docker package here ships with [Portainer](https://www.portainer.io/), a web service to manage your docker environment.
 It runs on port 9000, which is also used by Twonky MediaServer... so make sure you disable DLNA before installing Docker.
 
@@ -35,6 +41,7 @@ To update Portainer, see [here](https://github.com/WDCommunity/wdpksrc/issues/41
 
 
 ## Uninstall
+
 When you want to completely erase the changes made by this package, uninstall docker via the apps tab in the web UI.
 Then use SSH (e.g. with winscp) to remove the [docker root](#Docker-root).
 
