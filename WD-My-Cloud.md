@@ -7,7 +7,7 @@ Work in progress
 * [Apps](#3rd-party-apps)
   * [Downloads](#Downloads)
   * [Create your own](#create-your-own)
-* [Tips'n Tricks](WD-web-tricks)
+* [Tips'n Tricks](OS3-tricks)
 
 # Hardware overview
 
