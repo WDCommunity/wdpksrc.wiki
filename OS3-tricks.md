@@ -15,7 +15,6 @@ ps w | grep e2fsck
 
 ## Secure downloads with wget
 
-
 The firmware ships without ca certificates (or outdated certs) and uses wget --no-check-certificate too often.
 Use secure downloads by installing the mozilla ca bundle.
 
@@ -26,7 +25,11 @@ mv cacert.pem /etc/ssl/cert.pem
 
 ## Public access to WD web
 
-Normally, the WD web interface is only available in the local network. Run this script to remove that limitation.
+Normally, the WD web interface is only available in the local network. 
+In the apache webserver configuration, there are filters restricting access to the current subnet.
+There is a button in the web GUI to enable remote access.
+
+Alternatively, run this script to remove the access restrictions.
 
 ```bash
 #!/bin/sh
@@ -36,6 +39,7 @@ sed -i -e '/<RequireAny>/{N;N;N;d}' $CONFIG
 
 kill -HUP $(pidof httpd)
 ```
+Note that you may need to portforward 80/443 in your router (and be aware of the security impact!)
 
 ## Disable HTTPS for WD web
 
