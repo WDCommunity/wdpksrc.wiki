@@ -1,4 +1,20 @@
+## Reboot issues
+
+A My Cloud device with a lot of services running may get stuck when trying to reboot. This is due to the custom reboot script on the NAS sometimes failing to stop all these services. It may also fail to unmount the main volume, cancelling the reboot.
+
+You can bypass this custom reboot script with busybox to do a **forced reboot**.
+```
+busybox reboot
+```
+On the next boot the NAS usually runs a file system check (due to unclean reboot). Access to the web interface and 3rd party applications are started after the file system check, but SSH access is available.
+
+This fsck may take a while
+```
+ps w | grep e2fsck
+```
+
 ## Secure downloads with wget
+
 
 The firmware ships without ca certificates (or outdated certs) and uses wget --no-check-certificate too often.
 Use secure downloads by installing the mozilla ca bundle.
