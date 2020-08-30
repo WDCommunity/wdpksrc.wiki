@@ -1,4 +1,4 @@
-[My Cloud](WD-My-Cloud)
+[My Cloud (OS3 and OS5)](WD-My-Cloud)
 
 [My Cloud Home](My-Cloud-Home)
 
