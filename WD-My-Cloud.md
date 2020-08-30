@@ -73,6 +73,8 @@ _Warning: use these applications at your own risk. Some of these apps may not be
 
 When facing issues and you can't find answers on the community forum nor here, please [create a ticket](https://github.com/WDCommunity/wdpksrc/issues).
 
+_Feel free to add your repo to this section!_
+
 ## Downloads
 
 * [Github releases](https://github.com/WDCommunity/wdpksrc/releases)
