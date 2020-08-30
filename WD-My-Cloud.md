@@ -1,4 +1,6 @@
-Work in progress
+The WD My Cloud series run a Debian based OS. As with most embedded devices, the base OS is a compressed readonly [squashfs](https://en.wikipedia.org/wiki/SquashFS) image on the internal flash memory. During boot, user data and extensions are loaded from the Main Volume on the hard drives. 
+
+This means the user can make modifications on the in-memory representation of the OS, but those changes are lost on reboot so the device starts in a clean state. There are several ways to make persistent changes however.
 
 # Overview
 
@@ -11,20 +13,10 @@ Work in progress
 
 # Hardware overview
 
-## Supported Devices
+[Spreadsheet](https://docs.google.com/spreadsheets/d/1kdgN_Dn58hR8psrTnMHZNmpzxY6BfKERAzWCF6J5XcA/edit#gid=0
+)
 
-### ARMv5
-Firmware: xxx
-Kernel: xxx
-* WD MyCloud EX4
-Warning: many packages dropped support this platform as the toolchain too outdated (EGLIBC 2.8)
-
-### ARMv7
-Firmware: OS3 v2.12.xxx 
-Kernel: 3.2.40
-* WD MyCloud (Gen1) 
-* WD MyCloud EX2 -- EGLIBC 2.15
-* WD MyCloud Mirror (Gen1)
+## OS5
 
 ### ARMv7 
 Firmware: OS3 v2.31.xxx 
@@ -46,6 +38,23 @@ Firmware: OS3 v2.31.xxx
 Kernel 4.1.13
 * WD MyCloud PR2100
 * WD MyCloud PR4100
+
+## OS3
+
+These devices are no longer receive software updates by WD.
+
+### ARMv5
+Firmware: xxx
+Kernel: xxx
+* WD MyCloud EX4
+Warning: many packages dropped support this platform as the toolchain too outdated (EGLIBC 2.8)
+
+### ARMv7
+Firmware: OS3 v2.12.xxx 
+Kernel: 3.2.40
+* WD MyCloud (Gen1) 
+* WD MyCloud EX2 -- EGLIBC 2.15
+* WD MyCloud Mirror (Gen1)
 
 More hardware info [here](Platform-info)
 
