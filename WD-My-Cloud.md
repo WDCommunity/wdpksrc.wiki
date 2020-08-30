@@ -47,7 +47,8 @@ These devices are no longer receive software updates by WD.
 Firmware: xxx
 Kernel: xxx
 * WD MyCloud EX4
-Warning: many packages dropped support this platform as the toolchain too outdated (EGLIBC 2.8)
+
+_Warning: many packages dropped support this platform as the toolchain too outdated (EGLIBC 2.8)_
 
 ### ARMv7
 Firmware: OS3 v2.12.xxx 
