@@ -80,7 +80,7 @@ When facing issues and you can't find answers on the community forum nor here, p
 
 ### ARM only
 
-* Allester Fox: official website and mirror
+* [Allester Fox: official website and mirror](https://community.wd.com/t/wd-mycloud-gen2-enable-apps-install-tab-apps/177885)
 * https://github.com/machsix/WDMyCloud-Gen2
 * https://github.com/hashashin/mycloudapps
 
